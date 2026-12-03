@@ -325,6 +325,15 @@ def quotidien() -> None:
         journal("Nouveau(x) site(s) : " + ", ".join(s.get("nom", s["id"]) for s in nouveaux))
         historique(nouveaux, 60)
     t = aujourd_hui_paris()
+    # journées plus anciennes (jusqu'à 14 jours) : seulement si une courbe de consommation mesurée
+    # est arrivée depuis (Enedis en retard) ou si les prix spot manquaient ; aucun appel sinon
+    for k in range(14, 3, -1):
+        d = t - timedelta(days=k)
+        deja = lire_json(DOSSIER_REAL / f"{d.isoformat()}.json", {"sites": {}}) or {"sites": {}}
+        idx = index_journee(d)
+        if any(s["id"] in deja.get("sites", {}) and (_conso_arrivee(s, deja["sites"][s["id"]], idx)
+                                                     or _prix_manquant(deja["sites"][s["id"]])) for s in sites):
+            realise(sites, d)
     for k in (3, 2, 1):
         realise(sites, t - timedelta(days=k))
     correction.mettre_a_jour(sites)
