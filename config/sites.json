@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "mis_a_jour": "2026-12-03T07:44:20.048Z",
+  "mis_a_jour": "2026-12-03T07:46:37.206Z",
   "acces": {},
   "conventions": {
     "azimut": "PVsyst : 0 = Sud, -90 = Est, +90 = Ouest",
@@ -14,7 +14,7 @@
       "type": "residentiel",
       "prm": "19462518050078",
       "jeton_secret": "ENEDIS_JETON_01",
-      "jeton_le": "2026-11-02",
+      "jeton_le": "2026-12-03",
       "lat": 45.697523,
       "lon": 5.134339,
       "altitude": 240,
