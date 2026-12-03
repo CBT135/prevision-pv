@@ -1,4 +1,20 @@
-"""Courbes de charge Enedis (compteurs Linky ≤ 36 kVA) via la passerelle MyElectricalData.
+"""Courbes de charge Enedis (compteurs Linky ≤ 36 kVA) via Conso API (conso.boris.sh) ou MyElectricalData.
+
+Fin novembre 2026, Enedis a coupé son ancienne API « Metering data V5 », que la passerelle
+myelectricaldata.fr utilise encore : depuis, elle ne renvoie plus rien (ou un refus de quota 900804).
+Conso API utilise la nouvelle API Enedis « Mesure synchrone V2 ». Le type de jeton est reconnu tout
+seul : un jeton Conso API est un JWT (trois parties séparées par des points) qui liste les PRM autorisés.
+
+Conso API : GET https://conso.boris.sh/api/courbe_de_charge_<consommation|production>?pointId=<PRM>
+&dateDebut=<J>&dateFin=<J'> (fin exclue, une semaine par appel), en-tête « Authorization: Bearer <jeton> ».
+Réponse : grandeur[].points[] avec v (W, puissance moyenne), d (FIN d'intervalle, heure de Paris), p (pas).
+Règles du service (blocage de l'adresse IP sans recours en cas d'abus) : 1 appel par jour et par PRM,
+2 à 3 au plus, jamais en boucle ni en parallèle, pas de nouvel essai automatique après une erreur. D'où,
+pour Conso API : au plus 2 tentatives par PRM et par jour (règle commune ci-dessous), aucun nouvel essai
+sur erreur, arrêt de tous les appels Conso API du passage au premier 403 / 429 / 5xx, reprise limitée à
+14 jours (2 appels) quand l'historique manque.
+
+MyElectricalData (ancien fonctionnement, conservé pour un éventuel retour de la passerelle) :
 
 Un jeton par PRM, obtenu sur myelectricaldata.fr après consentement sur le compte Enedis du titulaire,
 stocké dans un secret du dépôt ENEDIS_JETON_01 … ENEDIS_JETON_20, écrit par la page « Base de données des sites »
@@ -34,7 +50,10 @@ from ..commun import (DOSSIER_CONSO, DOSSIER_DATA, DOSSIER_DEPOT, TZ, aujourd_hu
                       lire_json, secret)
 
 BASE = "https://www.myelectricaldata.fr"
-JOURS_REPRISE = 60  # historique récupéré au premier passage
+BASE_CONSO = "https://conso.boris.sh/api"
+AGENT = "prevision-pv (github.com/CBT135/prevision-pv)"
+JOURS_REPRISE = 60  # historique récupéré au premier passage (MyElectricalData)
+JOURS_REPRISE_CONSO = 14  # Conso API : 2 appels au plus
 HEURE_PREMIERE = 7   # heure de Paris : première tentative du jour pour la veille
 HEURE_SECONDE = 14   # seconde tentative si la veille manquait encore le matin
 ECART_APPELS_S = 0.3  # Enedis : 5 appels / seconde au plus
@@ -72,7 +91,101 @@ def nom_secret(prm: str) -> str:
     return "ENEDIS_" + "".join(c for c in str(prm) if c.isalnum())
 
 
+def est_conso_api(jeton: str) -> bool:
+    return jeton.count(".") == 2 and " " not in jeton.strip()
+
+
+def prm_du_jeton(jeton: str) -> list[str]:
+    """PRM listés dans un jeton Conso API (charge utile du JWT, lue sans vérifier la signature)."""
+    import base64
+    import json
+    try:
+        charge = jeton.strip().split(".")[1]
+        d = json.loads(base64.urlsafe_b64decode(charge + "=" * (-len(charge) % 4)))
+    except Exception:
+        return []
+    for k in ("sub", "usagePointIds", "prms", "prm"):
+        v = d.get(k)
+        if isinstance(v, list):
+            return [str(x) for x in v]
+        if isinstance(v, str):
+            return [x.strip() for x in v.replace(";", ",").split(",") if x.strip()]
+    return []
+
+
+class ArretConso(RuntimeError):
+    """Conso API refuse ou est indisponible : plus aucun appel Conso API pendant ce passage."""
+
+
+_ARRET_CONSO: list[str] = []
+
+
+def _appel_conso(sens: str, prm: str, jeton: str, debut: date, fin: date) -> pd.Series:
+    if _ARRET_CONSO:
+        raise ArretConso(_ARRET_CONSO[0])
+    type_ = "courbe_de_charge_consommation" if sens == "consumption" else "courbe_de_charge_production"
+    attente = ECART_APPELS_S - (time.monotonic() - _dernier_appel[0])
+    if attente > 0:
+        time.sleep(attente)
+    try:  # un seul essai, jamais de nouvel essai automatique (règles de Conso API)
+        r = requests.get(f"{BASE_CONSO}/{type_}", params={"pointId": prm, "dateDebut": str(debut), "dateFin": str(fin)},
+                         headers={"Authorization": f"Bearer {jeton.strip()}", "Accept": "application/json",
+                                  "User-Agent": AGENT}, timeout=60)
+    finally:
+        _dernier_appel[0] = time.monotonic()
+    _DIAG.append(f"{debut}→{fin} : HTTP {r.status_code} {r.text[:160]!r}")
+    if r.status_code == 404:  # no_data_found : rien sur la période, ou collecte horaire non activée
+        if "collect" in r.text.lower() or "no_data" in r.text.lower():
+            return pd.Series(dtype=float)
+        return pd.Series(dtype=float)
+    if r.status_code == 401:
+        raise RuntimeError("Conso API : jeton invalide ou sans accès à ce PRM. Refaire le consentement sur "
+                           "conso.boris.sh avec le compte Enedis du titulaire, puis saisir le nouveau jeton")
+    if r.status_code == 400:
+        raise RuntimeError(f"Conso API : requête refusée ({r.text[:160]!r})")
+    if r.status_code in (403, 429) or r.status_code >= 500:
+        motif = {403: "adresse IP bloquée par Conso API", 429: "quota Conso API atteint"}.get(
+            r.status_code, f"Conso API indisponible (HTTP {r.status_code})")
+        _ARRET_CONSO.append(motif)
+        raise ArretConso(f"{motif} ; plus d'appel Conso API avant la prochaine tentative autorisée")
+    r.raise_for_status()
+    corps = r.json() or {}
+    grandeurs = corps.get("grandeur") or (corps.get("meter_reading") or {}).get("grandeur") or []
+    points = []
+    for g in grandeurs:
+        if str(g.get("grandeurPhysique", "PA")).upper() in ("PA", "") or len(grandeurs) == 1:
+            points = g.get("points") or []
+            facteur = 0.001 if str(g.get("unite", "W")).upper() == "W" else 1.0
+            break
+    fins, vals, prec = [], [], None
+    for it in points:
+        try:
+            t = pd.Timestamp(str(it["d"]).replace("T", " ")[:19])
+            v = float(it["v"]) * facteur
+        except (KeyError, ValueError, TypeError):
+            continue
+        if t.tzinfo is not None:
+            loc = t.tz_convert(TZ)
+        else:
+            loc = t.tz_localize(TZ, ambiguous=True, nonexistent="shift_forward")
+            if prec is not None and loc <= prec:
+                loc = t.tz_localize(TZ, ambiguous=False, nonexistent="shift_forward")
+                if loc <= prec:
+                    continue
+        prec = loc
+        fins.append(loc.tz_convert("UTC"))
+        vals.append(v)
+    s = pd.Series(vals, index=pd.DatetimeIndex(fins)) if fins else pd.Series(dtype=float)
+    return s[~s.index.duplicated()].sort_index()
+
+
 def _appel(sens: str, prm: str, jeton: str, debut: date, fin: date) -> pd.Series:
+    if est_conso_api(jeton):
+        return _appel_conso(sens, prm, jeton, debut, fin)
+    return _appel_med(sens, prm, jeton, debut, fin)
+
+
+def _appel_med(sens: str, prm: str, jeton: str, debut: date, fin: date) -> pd.Series:
     url = f"{BASE}/{sens}_load_curve/{prm}/start/{debut}/end/{fin}/cache"
     for essai in range(2):  # un seul nouvel essai, sur erreur serveur ; jamais sur 429
         r = _get(url, jeton)
@@ -86,8 +199,10 @@ def _appel(sens: str, prm: str, jeton: str, debut: date, fin: date) -> pd.Series
                            "Enedis sur myelectricaldata.fr pour ce PRM, puis vérifier que le jeton saisi est bien celui de ce PRM")
     if r.status_code == 404:  # Enedis ne détient rien sur la période
         return pd.Series(dtype=float)
-    if r.status_code == 429:
-        raise RuntimeError(f"quota de requêtes MyElectricalData atteint ({r.text[:160]!r}), "
+    if r.status_code == 429 or "900804" in r.text:
+        raise RuntimeError(f"MyElectricalData : refus 900804 / quota ({r.text[:120]!r}). Depuis fin novembre 2026 la "
+                           "passerelle appelle une API Enedis arrêtée : saisir un jeton Conso API (conso.boris.sh) "
+                           f"dans la fiche du site. Détail : quota de requêtes MyElectricalData atteint ({r.text[:160]!r}), "
                            "nouvel essai à la prochaine tentative autorisée")
     if r.status_code in (401, 403):
         raise RuntimeError(f"jeton refusé ({r.status_code}) : consentement expiré ou jeton à renouveler sur myelectricaldata.fr")
@@ -113,7 +228,12 @@ def _chercher_emplacement(prm: str) -> str | None:
     for i in range(1, 21):
         nom = f"ENEDIS_JETON_{i:02d}"
         jeton = secret(nom)
-        if not jeton:
+        if jeton and est_conso_api(jeton) and prm in prm_du_jeton(jeton):
+            return nom
+    for i in range(1, 21):
+        nom = f"ENEDIS_JETON_{i:02d}"
+        jeton = secret(nom)
+        if not jeton or est_conso_api(jeton):
             continue
         r = _get(f"{BASE}/contracts/{prm}/cache", jeton)
         if r.ok:
@@ -207,10 +327,15 @@ def _actualiser(site: dict, sens: str, prm: str, nom: str | None, d: Path, exist
     if not jeton:
         journal(f"  {site.get('nom')} : secret {nom} vide ou non déclaré dans le workflow, courbe Enedis non récupérée")
         return "secret vide"
-    debut = fin - timedelta(days=JOURS_REPRISE)
+    conso_api = est_conso_api(jeton)
+    debut = fin - timedelta(days=JOURS_REPRISE_CONSO if conso_api else JOURS_REPRISE)
     if len(existant):
         derniere = existant.index.max().tz_convert(TZ).date()
         debut = max(debut, derniere - timedelta(days=2))  # Enedis complète parfois avec retard
+    if conso_api and prm_du_jeton(jeton) and prm not in prm_du_jeton(jeton):
+        journal(f"  {site.get('nom')} : le jeton Conso API de {nom} ne couvre pas le PRM {prm} "
+                f"(PRM du jeton : {', '.join(prm_du_jeton(jeton))})")
+        return "jeton sans ce PRM"
     morceaux, d0 = [], debut
     while d0 < fin:
         d1 = min(d0 + timedelta(days=7), fin)
@@ -219,7 +344,13 @@ def _actualiser(site: dict, sens: str, prm: str, nom: str | None, d: Path, exist
     nouveau = pd.concat(morceaux) if morceaux else pd.Series(dtype=float)
     if nouveau.empty:
         journal(f"  {site.get('nom')} : aucune courbe Enedis {sens} du {debut} au {fin - timedelta(days=1)}")
-        _diagnostic(sens, prm, jeton)
+        if conso_api:  # aucun appel de contrôle supplémentaire avec Conso API
+            for l in _DIAG[-2:]:
+                journal(f"    réponse Conso API {l}")
+            journal("    (si la réponse est no_data_found : activer « Enregistrement » et « Collecte » de la "
+                    "consommation horaire dans le compte Enedis du titulaire)")
+        else:
+            _diagnostic(sens, prm, jeton)
         return "rien reçu"
     _ecrire(d, pd.concat([existant[~existant.index.isin(nouveau.index)], nouveau]))
     journal(f"  {site.get('nom')} : courbe Enedis {'consommation' if sens == 'consumption' else 'production'} "

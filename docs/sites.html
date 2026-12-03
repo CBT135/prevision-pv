@@ -436,7 +436,7 @@ function render(){
       <span class="meta"><span class="num">${fmtP(kwc(s))}</span><span>${esc(TYPES[s.type]||"")}</span><span>${esc(MODES[s.valorisation.mode].short)}</span>${s.masque?"<span>Masque importé</span>":""}${s.actif?"":"<span>Désactivé</span>"}</span>
     </button>`}).join("");
   app.innerHTML=`
-  <header class="top"><div class="marque"><a href="index.html" title="Prévision PV"><img class="logo" src="icons/icon.svg" alt="Prévision PV" width="44" height="44"></a><div><h1>Base de données des sites PV</h1><p class="sub">Paramètres des centrales pour la prévision J+1 au pas 15 min · <a href="index.html">Voir les prévisions</a> · <span class="num">version du 5 nov., 22 h 30</span></p></div></div>${syncChip()}</header>
+  <header class="top"><div class="marque"><a href="index.html" title="Prévision PV"><img class="logo" src="icons/icon.svg" alt="Prévision PV" width="44" height="44"></a><div><h1>Base de données des sites PV</h1><p class="sub">Paramètres des centrales pour la prévision J+1 au pas 15 min · <a href="index.html">Voir les prévisions</a> · <span class="num">version du 3 déc., 9 h</span></p></div></div>${syncChip()}</header>
   ${verrouHtml()}
   ${msgHtml()}
   <div class="list">${items||`<div class="empty">Aucun site. Ajoutez le premier avec « Nouveau site ».</div>`}</div>
@@ -538,12 +538,13 @@ async function enregistrerSge(){
     :`Accès SGE (${env}) enregistré dans les secrets GitHub et base des sites enregistrée.`);
 }
 function jetonEnedis(chemin,prmPath){
-  if(st.edIdx<0)return`<p class="msg warn">Validez d'abord le site (bouton « Valider le site » en bas de page) : il est alors enregistré dans la base. Rouvrez-le ensuite pour saisir le jeton MyElectricalData.</p>`;
+  if(st.edIdx<0)return`<p class="msg warn">Validez d'abord le site (bouton « Valider le site » en bas de page) : il est alors enregistré dans la base. Rouvrez-le ensuite pour saisir le jeton Conso API.</p>`;
   const le=get(chemin),nom=get(chemin.replace(/jeton_le$/,"jeton_secret")),id="jt-"+chemin.replace(/\./g,"-");
-  return`<div class="pan"><div class="grid"><label class="f">Jeton MyElectricalData${nom?` <span class="u">secret ${esc(nom)}</span>`:""}<input id="${id}" class="secret" type="text" name="jeton-${id}" autocomplete="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" data-form-type="other" placeholder="${le?"enregistré le "+esc(le)+" · coller pour remplacer":"coller le jeton"}"></label></div>
+  return`<div class="pan"><div class="grid"><label class="f">Jeton Conso API${nom?` <span class="u">secret ${esc(nom)}</span>`:""}<input id="${id}" class="secret" type="text" name="jeton-${id}" autocomplete="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" data-form-type="other" placeholder="${le?"enregistré le "+esc(le)+" · coller pour remplacer":"coller le jeton"}"></label></div>
   ${st.jetonMsg&&st.jetonMsg.chemin===chemin?`<p class="msg ${st.jetonMsg.kind}" role="status">${esc(st.jetonMsg.text)}</p>`:""}
   <div class="row"><button data-jeton="${chemin}|${prmPath}">${le?"Remplacer le jeton":"Enregistrer le jeton dans les secrets GitHub"}</button>${le?`<span class="chip ok">Jeton enregistré le ${esc(le)}</span>`:`<span class="chip warn">Aucun jeton</span>`}</div>
-  <p class="hint">Jeton obtenu sur myelectricaldata.fr après consentement sur le compte Enedis du titulaire du PRM (compteur Linky ≤ 36 kVA ; activer aussi l'enregistrement de la courbe de charge dans l'espace client Enedis). Il est chiffré dans ce navigateur et envoyé directement dans les secrets du dépôt : il n'apparaît ni dans la base des sites ni dans le dépôt. Le jeton GitHub doit avoir la permission « Secrets : Read and write ».</p></div>`}
+  <p class="hint">Jeton obtenu sur <a href="https://conso.boris.sh" target="_blank" rel="noopener">conso.boris.sh</a> après consentement sur le compte Enedis du titulaire (compteur Linky ≤ 36 kVA) ; un même jeton couvre tous les PRM du compte, il peut être collé dans chaque site concerné. Activer aussi « Enregistrement » et « Collecte » de la consommation horaire dans l'espace client Enedis. MyElectricalData ne fonctionne plus depuis l'arrêt de l'ancienne API Enedis fin novembre 2026 (ses jetons restent acceptés si la passerelle revient). Il est chiffré dans ce navigateur et envoyé directement dans les secrets du dépôt : il n'apparaît ni dans la base des sites ni dans le dépôt. Le jeton GitHub doit avoir la permission « Secrets : Read and write ».</p></div>`}
+function jwtPrm(t){const p=t.split(".");if(p.length!==3)return null;try{const b=p[1].replace(/-/g,"+").replace(/_/g,"/");const d=JSON.parse(atob(b+"=".repeat((4-b.length%4)%4)));return Array.isArray(d.sub)?d.sub.map(String):null}catch(e){return null}}
 function get(path){return path.split(".").reduce((o,k)=>o==null?o:o[k],st.ed)}
 function set(path,val){const ks=path.split(".");let o=st.ed;for(let i=0;i<ks.length-1;i++)o=o[ks[i]];o[ks[ks.length-1]]=val}
 
@@ -607,7 +608,7 @@ function renderEdit(){
     <div class="grid">${txt("prm","PRM du point de livraison",{ph:"14 chiffres · laisser vide si inconnu",mono:true})}</div>
     ${String(s.prm||"").trim()?(s.type==="residentiel"?jetonEnedis("jeton_le","prm")
       :`<p class="hint">Compteur de plus de 36 kVA : choisissez la source « Enedis SGE » dans « Données mesurées » (accès tiers SGE). Sinon, mesures viennent de la supervision ou d'un fichier déposé.</p>`)
-      :`<p class="hint">Si le PRM est connu, saisissez-le : pour une toiture résidentielle (Linky ≤ 36 kVA), la courbe Enedis pourra être récupérée chaque jour avec un jeton MyElectricalData.</p>`}
+      :`<p class="hint">Si le PRM est connu, saisissez-le : pour une toiture résidentielle (Linky ≤ 36 kVA), la courbe Enedis pourra être récupérée chaque jour avec un jeton Conso API (conso.boris.sh).</p>`}
     <label class="chk"><input type="checkbox" id="eActif" ${s.actif?"checked":""}> Site actif (inclus dans le calcul quotidien)</label>`,openSet.has("loc"))}
   ${sec("pans","Champs PV",`<span class="chip plain num">${fmtP(kwc(s))}</span>`,`${pans}<div class="row"><button id="eAddPan">Ajouter un champ (autre orientation)</button></div>`,openSet.has("pans"))}
   ${sec("tech","Modules, onduleurs et pertes","",`<div class="grid">${num("modules.gamma_pct","Coeff. température Pmax","%/°C",{ph:"ex. −0,35"})}${sel("modules.pose","Mode de pose",POSES)}
@@ -619,7 +620,7 @@ function renderEdit(){
     ${num("modules.rendement_pct","Rendement des modules (STC)","%",{ph:"ex. 15,5"})}</div>
     <p class="hint">Avec Uc et Uv, la température des cellules suit le modèle PVsyst ; sinon le mode de pose fixe un modèle thermique par défaut.</p>`,openSet.has("tech"))}
   ${sec("mask","Masque d'horizon",mOk?`<span class="chip ok">${m.source==="pvgis"?"PVGIS":"Importé"}</span>`:m?`<span class="chip warn">PVGIS en attente</span>`:`<span class="chip">Aucun</span>`,maskInner,openSet.has("mask"))}
-  ${sec("mes","Données mesurées","",`<div class="grid">${sel("mesures.source","Source des mesures J+1",{enphase:"API Enphase",enedis:"Compteur Enedis Linky (MyElectricalData)",enedis_sge:"Enedis SGE (compteur > 36 kVA)",csv:"Fichier compteur déposé (CSV)",supervision:"Supervision (API à définir)"})}
+  ${sec("mes","Données mesurées","",`<div class="grid">${sel("mesures.source","Source des mesures J+1",{enphase:"API Enphase",enedis:"Compteur Enedis Linky (Conso API)",enedis_sge:"Enedis SGE (compteur > 36 kVA)",csv:"Fichier compteur déposé (CSV)",supervision:"Supervision (API à définir)"})}
     ${s.mesures.source==="enphase"?txt("mesures.enphase_system_id","Identifiant système Enphase",{mono:true}):""}
     ${sel("mesures.copie_de","Mesures partagées avec",Object.assign({"":"Aucun (mesures propres)"},Object.fromEntries(st.sites.filter(x=>x.id!==s.id&&!(x.mesures||{}).copie_de).map(x=>[x.id,x.nom||x.id]))))}
     ${txt("mesures.prm_production","PRM de production",{ph:s.mesures.source==="enedis"?"14 chiffres":s.mesures.source==="enedis_sge"&&s.prm?"PRM du site par défaut":"facultatif",mono:true})}</div>
@@ -673,7 +674,9 @@ function bindEdit(){
     const prm=get(prmPath),val=(inp&&inp.value||"").trim();
     const dire=(k,t)=>{st.jetonMsg={chemin,kind:k,text:t};rerender()};
     if(!prm){dire("bad","Saisissez d'abord le PRM.");return}
-    if(!val){dire("bad","Collez le jeton MyElectricalData avant d'enregistrer.");return}
+    if(!val){dire("bad","Collez le jeton Conso API avant d'enregistrer.");return}
+    const prmJwt=jwtPrm(val);
+    if(prmJwt&&!prmJwt.includes(String(prm).trim())){dire("bad",`Ce jeton Conso API ne couvre pas le PRM ${prm} (PRM du jeton : ${prmJwt.join(", ")}). Refaites le consentement sur conso.boris.sh en cochant ce compteur.`);return}
     b.disabled=true;b.textContent="Chiffrement et envoi…";
     let nom;
     try{const cs=chemin.replace(/jeton_le$/,"jeton_secret");nom=secretPour(cs);await ghSecret(nom,val);set(cs,nom);set(chemin,new Date().toISOString().slice(0,10))}

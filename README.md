@@ -82,13 +82,17 @@ Ouvrir `https://<compte>.github.io/prevision-pv/sites.html`, saisir le jeton Git
 2. Actions → *Calcul quotidien* → *Run workflow*.
 3. Ouvrir `https://<compte>.github.io/prevision-pv/`.
 
-## Courbes Enedis (MyElectricalData)
+## Courbes Enedis (Conso API)
 
-Pour un compteur Linky ≤ 36 kVA (particulier ou petit professionnel), le titulaire du PRM donne son consentement sur [myelectricaldata.fr](https://www.myelectricaldata.fr), qui fournit un jeton par PRM. L'enregistrement de la courbe de charge doit aussi être activé dans l'espace client Enedis.
+Pour un compteur Linky ≤ 36 kVA (particulier ou petit professionnel), le titulaire donne son consentement sur [conso.boris.sh](https://conso.boris.sh) avec son compte Enedis ; Conso API fournit un jeton (valable 3 ans) qui couvre tous les PRM du compte. « Enregistrement » et « Collecte » de la consommation horaire doivent aussi être activés dans l'espace client Enedis.
 
-Dans la fiche du site, saisir le **PRM du point de livraison** (section « Site et localisation », à demander pour tout nouveau site). Pour une toiture résidentielle, le champ du jeton apparaît alors : coller le jeton puis « Enregistrer le jeton dans les secrets GitHub » (la base des sites est enregistrée dans la foulée). Ce PRM sert à la courbe de consommation en autoconsommation (source « Courbe de charge Enedis ») et à la production si la source des mesures est « Compteur Enedis Linky ». Un second compteur peut se saisir dans la valorisation ou les mesures, avec son propre jeton. Le jeton est chiffré dans le navigateur avec la clé publique du dépôt et stocké dans un secret `ENEDIS_JETON_01` à `ENEDIS_JETON_20` (emplacement attribué par la page et noté dans la fiche) ; le jeton lui-même n'est jamais écrit dans `sites.json`. Les noms sont fixes car GitHub bloque un workflow qui lit l'ensemble des secrets (`toJSON(secrets)`) : il exige alors une approbation manuelle à chaque passage. Le jeton GitHub de la page doit avoir **Contents** et **Secrets : Read and write**.
+MyElectricalData (myelectricaldata.fr) ne renvoie plus rien depuis fin novembre 2026 : Enedis a coupé l'ancienne API « Metering data V5 » que la passerelle appelle encore. Conso API utilise la nouvelle API « Mesure synchrone V2 ». Le calcul reconnaît le type de jeton tout seul (un jeton Conso API est un JWT) ; un jeton MyElectricalData reste accepté si la passerelle revient.
 
-À chaque calcul quotidien, les courbes sont récupérées (60 jours au premier passage, puis les derniers jours) et rangées dans `data/conso/<id_site>/enedis_AAAA-MM.csv` ou `data/mesures_depot/<id_site>/enedis_AAAA-MM.csv`.
+Règles de Conso API (adresse IP bloquée sans recours en cas d'abus) : au plus 2 tentatives par PRM et par jour, une semaine par appel, aucun nouvel essai automatique, arrêt de tous les appels Conso API du passage au premier refus (403, 429) ou panne (5xx), reprise de 14 jours au plus quand l'historique manque.
+
+Dans la fiche du site, saisir le **PRM du point de livraison** (section « Site et localisation », à demander pour tout nouveau site). Pour une toiture résidentielle, le champ du jeton apparaît alors : coller le jeton Conso API (le même pour tous les PRM du compte) puis « Enregistrer le jeton dans les secrets GitHub » (la base des sites est enregistrée dans la foulée). Ce PRM sert à la courbe de consommation en autoconsommation (source « Courbe de charge Enedis ») et à la production si la source des mesures est « Compteur Enedis Linky ». Un second compteur peut se saisir dans la valorisation ou les mesures, avec son propre jeton. Le jeton est chiffré dans le navigateur avec la clé publique du dépôt et stocké dans un secret `ENEDIS_JETON_01` à `ENEDIS_JETON_20` (emplacement attribué par la page et noté dans la fiche) ; le jeton lui-même n'est jamais écrit dans `sites.json`. Les noms sont fixes car GitHub bloque un workflow qui lit l'ensemble des secrets (`toJSON(secrets)`) : il exige alors une approbation manuelle à chaque passage. Le jeton GitHub de la page doit avoir **Contents** et **Secrets : Read and write**.
+
+À chaque calcul quotidien, les courbes sont récupérées (14 jours au premier passage avec Conso API, puis les derniers jours) et rangées dans `data/conso/<id_site>/enedis_AAAA-MM.csv` ou `data/mesures_depot/<id_site>/enedis_AAAA-MM.csv`.
 
 ## Enedis SGE (compteurs > 36 kVA)
 
