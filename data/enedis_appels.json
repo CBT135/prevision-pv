@@ -1,14 +1,14 @@
 {
  "19462518050078_consumption": {
   "jour": "2026-12-03",
-  "tentatives": 1,
+  "tentatives": 0,
   "derniere": "2026-12-03T07:58+01:00",
-  "statut": "échec : quota de requêtes MyElectricalData atteint ('{\"detail\":\"{\\\\\"code\\\\\":\\\\\"900804\\\\\",\\\\\"message\\\\\":\\\\\"Message throttled out\\\\\",\\\\\"description\\\\\":\\\\\"You have exceeded your quota .You can access API"
+  "statut": "remis à zéro : tentatives du matin faites auprès de MyElectricalData, nouveau jeton Conso API"
  },
  "19425180815654_production": {
   "jour": "2026-12-03",
-  "tentatives": 1,
+  "tentatives": 0,
   "derniere": "2026-12-03T07:58+01:00",
-  "statut": "rien reçu"
+  "statut": "remis à zéro : tentatives du matin faites auprès de MyElectricalData, nouveau jeton Conso API"
  }
 }
