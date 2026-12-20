@@ -1,670 +1,670 @@
-[09:43:52] Réalisé du 2026-12-17
-[09:43:52]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:52]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:52]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   Vouzance : mesures incomplètes (0%), nouvel essai demain
-[09:43:53]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
-[09:43:53]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   LM11 : mesures incomplètes (0%), nouvel essai demain
-[09:43:53] Réalisé du 2026-12-18
-[09:43:53]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   Vouzance : mesures incomplètes (0%), nouvel essai demain
-[09:43:53]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:53]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:53]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
-[09:43:53]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:53]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   LM11 : mesures incomplètes (0%), nouvel essai demain
-[09:43:54] Réalisé du 2026-12-19
-[09:43:54]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   Vouzance : mesures incomplètes (0%), nouvel essai demain
-[09:43:54]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
-[09:43:54]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
-[09:43:54]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
-[09:43:54]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
-[09:43:54]   LM11 : mesures incomplètes (0%), nouvel essai demain
-[09:43:55] Prévision du 2026-12-21
-[09:44:08]   prix du 2026-12-21 pas encore publiés
-[09:44:09]   CB - Installation personnelle en auto-consommation : 1.6 kWh, CA 0.26 €
-[09:44:09]   Vouzance : 5421.9 kWh, CA 489.16 €
-[09:44:09]   Vouzance-Spot (test) : 5421.9 kWh, CA None €
-[09:44:09]   LM11 : 5132.4 kWh, CA 2114.77 €
-[09:44:10]   CB - Installation personnelle en vente totale : 1.6 kWh, CA 1.01 €
+[10:14:43] Réalisé du 2026-12-17
+[10:14:43]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:43]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   Vouzance : mesures incomplètes (0%), nouvel essai demain
+[10:14:44]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
+[10:14:44]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:44]   LM11 : mesures incomplètes (0%), nouvel essai demain
+[10:14:44] Réalisé du 2026-12-18
+[10:14:44]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:44]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   Vouzance : mesures incomplètes (0%), nouvel essai demain
+[10:14:44]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:44]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
+[10:14:45]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:45]   LM11 : mesures incomplètes (0%), nouvel essai demain
+[10:14:45] Réalisé du 2026-12-19
+[10:14:45]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   Vouzance : mesures incomplètes (0%), nouvel essai demain
+[10:14:45]   gridvis_2026-10-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-25.csv : export GridVis, 276 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-10-31.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-03.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-04.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-05.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-06.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-07.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-08.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-09.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-10.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-11.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-12.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-13.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-14.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-15.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-15.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-16.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-16.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-17.csv : 2 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-17.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-18.csv : 6 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-18.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-19.csv : 8 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-19.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-20.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-20.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-21.csv : 15 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-21.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-22.csv : 17 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-22.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-23.csv : 22 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-23.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-24.csv : 48 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-24.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-25.csv : 59 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-25.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-26.csv : 53 valeurs absentes (« x »), non comptées
+[10:14:45]   gridvis_2026-11-26.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:45]   gridvis_2026-11-27.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   gridvis_2026-11-28.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   gridvis_2026-11-29.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   gridvis_2026-11-30.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   gridvis_2026-12-01.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   gridvis_2026-12-02.csv : export GridVis, 288 valeurs au pas de 5 min
+[10:14:46]   Vouzance-Spot (test) : mesures incomplètes (0%), nouvel essai demain
+[10:14:46]   gridvis_2026-10-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-13.csv : 16 valeurs absentes (« x »), non comptées
+[10:14:46]   gridvis_2026-10-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-14.csv : 50 valeurs absentes (« x »), non comptées
+[10:14:46]   gridvis_2026-10-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-15.csv : 62 valeurs absentes (« x »), non comptées
+[10:14:46]   gridvis_2026-10-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-25.csv : export GridVis, 92 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-10-31.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-03.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-04.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-05.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-06.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-07.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-08.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-09.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-10.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-11.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-12.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-13.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-14.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-15.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-16.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-17.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-18.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-19.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-20.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-21.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-22.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-23.csv : 1 valeurs absentes (« x »), non comptées
+[10:14:46]   gridvis_2026-11-23.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-24.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-25.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-26.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-27.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-28.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-29.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-11-30.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-12-01.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   gridvis_2026-12-02.csv : export GridVis, 96 valeurs au pas de 15 min, somme de 4 colonnes
+[10:14:46]   LM11 : mesures incomplètes (0%), nouvel essai demain
+[10:14:46] Prévision du 2026-12-21
+[10:15:03]   prix du 2026-12-21 pas encore publiés
+[10:15:03]   CB - Installation personnelle en auto-consommation : 1.6 kWh, CA 0.26 €
+[10:15:03]   Vouzance : 5421.9 kWh, CA 489.16 €
+[10:15:03]   Vouzance-Spot (test) : 5421.9 kWh, CA None €
+[10:15:04]   LM11 : 5132.4 kWh, CA 2114.77 €
+[10:15:04]   CB - Installation personnelle en vente totale : 1.6 kWh, CA 1.01 €
